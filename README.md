@@ -1,0 +1,1 @@
+A robust E-Commerce web application built with ASP.NET Core MVC and SQL Server. This project demonstrates a complete shopping workflow including product catalog, shopping cart, and user authentication using C# and Entity Framework Core
